@@ -1,0 +1,127 @@
+{
+  "chapter": 2,
+  "source_file": "HTMLS/chapter_02.html",
+  "total_sections": 9,
+  "sections": [
+    {
+      "section_id": "200",
+      "title": "Article 200 Use and Identification of Grounded Conductors",
+      "content": "",
+      "indent_level": 0,
+      "section_type": "article_header",
+      "subsections": [
+        {
+          "section_id": "200.1",
+          "title": "200.1 Scope",
+          "content": "This article provides requirements for the following: Identification of terminals Grounded conductors in premises wiring systems Identification of grounded conductors Informational Note: See Article 100 for definitions of Grounded Conductor , Equipment Grounding Conductor , and Grounding Electrode Conductor .",
+          "indent_level": 2,
+          "section_type": "content",
+          "subsections": []
+        },
+        {
+          "section_id": "200.2",
+          "title": "200.2 General",
+          "content": "Grounded conductors shall comply with 200.2(A) and (B).",
+          "indent_level": 2,
+          "section_type": "content",
+          "subsections": [
+            {
+              "section_id": "200.2_(A)",
+              "title": "(A) Insulation",
+              "content": "The grounded conductor , if insulated, shall have insulation that is (1) suitable, other than color, for any ungrounded conductor of the same circuit for systems of 1000 volts or less, or impedance grounded neutral systems of over 1000 volts , or (2) rated not less than 600 volts for solidly grounded neutral systems of over 1000 volts as described in 250.184(A) .",
+              "indent_level": 3,
+              "section_type": "content",
+              "subsections": []
+            },
+            {
+              "section_id": "200.2_(B)",
+              "title": "(B) Continuity",
+              "content": "The continuity of a grounded conductor shall not depend on a connection to a metallic enclosure , raceway , or cable armor. Informational Note: See 300.13(B) for the continuity of grounded conductors used in multiwire branch circuits .",
+              "indent_level": 3,
+              "section_type": "content",
+              "subsections": []
+            }
+          ]
+        },
+...
+
+        {
+          "section_id": "240.30",
+          "title": "240.30 General",
+          "content": "",
+          "indent_level": 2,
+          "section_type": "content",
+          "subsections": [
+            {
+              "section_id": "240.30_(A)",
+              "title": "(A) Protection From Physical Damage",
+              "content": "Overcurrent devices shall be protected from physical damage by one of the following: Installation in enclosures , cabinets , cutout boxes , or equipment assemblies Mounting on open-type switchboards , panelboards , or control boards that are in rooms or enclosures free from dampness and easily ignitible material and are accessible only to qualified personnel",
+              "indent_level": 3,
+              "section_type": "content",
+              "subsections": []
+            },
+            {
+              "section_id": "240.30_(B)",
+              "title": "(B) Operating Handle",
+              "content": "The operating handle of a circuit breaker shall be permitted to be accessible without opening a door or cover.",
+              "indent_level": 3,
+              "section_type": "content",
+              "subsections": []
+            }
+          ]
+        },
+        {
+          "section_id": "240.32",
+          "title": "240.32 Damp or Wet Locations",
+          "content": "Enclosures for overcurrent devices in damp or wet locations shall comply with 312.2 .",
+          "indent_level": 2,
+          "section_type": "content",
+          "subsections": []
+        },
+        {
+          "section_id": "240.33",
+          "title": "240.33 Vertical Position",
+          "content": "Enclosures for overcurrent devices shall be mounted in a vertical position. Circuit breaker enclosures shall be permitted to be installed horizontally where the circuit breaker is installed in accordance with 240.81 . Listed busway plug-in units shall be permitted to be mounted in orientations corresponding to the busway mounting position.",
+          "indent_level": 2,
+          "section_type": "content",
+          "subsections": []
+        },
+...
+
+        {
+          "section_id": "250.191",
+          "title": "250.191 Grounding System at Alternating-Current Substations",
+          "content": "For ac substations , the grounding system shall be in accordance with Part III of Article 250 . Informational Note: For further information on outdoor ac substation grounding, see IEEE 80-2013, IEEE Guide for Safety in AC Substation Grounding.",
+          "indent_level": 2,
+          "section_type": "content",
+          "subsections": []
+        },
+        {
+          "section_id": "250.194",
+          "title": "250.194 Grounding and Bonding of Fences and Other Metal Structures",
+          "content": "Metallic fences enclosing , and other metal structures in or surrounding, a substation with exposed electrical conductors and equipment shall be grounded and bonded to limit step, touch, and transfer voltages.",
+          "indent_level": 2,
+          "section_type": "content",
+          "subsections": [
+            {
+              "section_id": "250.194_(A)",
+              "title": "(A) Metal Fences",
+              "content": "Where metal fences are located within 5 m (16 ft) of the exposed electrical conductors or equipment , the fence shall be bonded to the grounding electrode system with wire -type bonding jumpers as follows: Bonding jumpers shall be installed at each fence corner and at maximum 50 m (160 ft) intervals along the fence. Where bare overhead conductors cross the fence, bonding jumpers shall be installed on each side of the crossing. Gates shall be bonded to the gate support post, and each gate support post shall be bonded to the grounding electrode system. Any gate or other opening in the fence shall be bonded across the opening by a buried bonding jumper . The grounding grid or grounding electrode systems shall be extended to cover the swing of all gates. The barbed wire strands above the fence shall be bonded to the grounding electrode system. Alternate designs performed under engineering supervision shall be permitted for grounding or bonding of metal fences. Informational Note No. 1: A nonconducting fence or section may provide isolation for transfer of voltage to other areas. Informational Note No. 2: See IEEE 80-2013, IEEE Guide for Safety in AC Substation Grounding, for design and installation of fence grounding.",
+              "indent_level": 3,
+              "section_type": "content",
+              "subsections": []
+            },
+            {
+              "section_id": "250.194_(B)",
+              "title": "(B) Metal Structures",
+              "content": "All exposed conductive metal structures, including guy wires within 2.5 m (8 ft) vertically or 5 m (16 ft) horizontally of exposed conductors or equipment and subject to contact by persons, shall be bonded to the grounding electrode systems in the area.",
+              "indent_level": 3,
+              "section_type": "content",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
